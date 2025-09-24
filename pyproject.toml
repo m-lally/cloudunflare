@@ -1,0 +1,13 @@
+[project]
+name = "cloudunflare-main"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dnspython>=2.8.0",
+    "ipaddress>=1.0.23",
+    "logging>=0.4.9.6",
+    "requests>=2.32.5",
+    "sockets>=1.0.0",
+]

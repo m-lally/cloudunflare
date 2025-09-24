@@ -8,7 +8,7 @@ import ipaddress
 import logging
 import argparse
 import sys
-import requests # For potential future HTTP probes, not directly used in core logic yet
+# import requests # For potential future HTTP probes, not directly used in core logic yet
 
 # --- Configuration ---
 # Configure logging for diagnostic reports
